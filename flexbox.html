@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .grandparent {
+            width: 500px;
+            height: 500px;
+            background-color: gray;
+            border: 10px solid darkgray;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .parent1 {
+            width: 250px;
+            height: 250px;
+            background-color: red;
+            border: 10px solid darkred;
+
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+        }
+        .child1 {
+            width: 50px;
+            height: 50px;
+            background-color: blue;
+            border: 10px solid darkblue;   
+        }
+        .child2 {
+            width: 50px;
+            height: 50px;
+            background-color: green;
+            border: 10px solid darkgreen;   
+        }
+        .child3 {
+            width: 50px;
+            height: 50px;
+            background-color: goldenrod;
+            border: 10px solid darkgoldenrod;   
+        }
+        .parent2 {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            border: 10px solid darkblue;
+        }
+        .parent3 {
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            border: 10px solid darkgreen;
+        }
+        .tbs:hover {
+            transform: scale(1.25, 1.25);
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="wrapper">
+        <div class="grandparent">
+            <div class="parent1 tbs">
+                <div class="child1 tbs"></div>
+                <div class="child2 tbs"></div>
+                <div class="child3 tbs"></div>
+            </div>
+            <div class="parent2 tbs"></div>
+            <div class="parent3 tbs"></div>
+        </div>
+    </div>
+</body>
+</html>

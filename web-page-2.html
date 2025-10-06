@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoExpert Clone</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+
+        /********** MENU ICON **********/
+        .menu-icon {
+            width: 50px;
+            height: 30px;
+            background-color: #231651;
+
+            display: none;
+        }
+        .line {
+            width: 40px;
+            height: 10px;
+            background-color: white;
+            border: 2px solid #231651;
+            border-radius: 10px;
+        }
+        .menu-icon:hover {
+            transform: scale(1.15, 1.15);
+        }
+        
+        /********** MENU ICON **********/
+        
+
+        /********** HEADING **********/
+        .header {
+            background-color: #231651;
+            color: white;
+            font-family: Agency Fb;
+            font-size: 25px;
+            height: 500px;
+            padding-top: 5px;
+            text-align: center;
+        }
+       
+        .header img {
+            
+            margin-top: 4rem;
+            width: clamp(25rem, 33rem, 35rem);
+            aspect-ratio: 2/1;
+            border: 0.2rem solid white;
+            border-radius: 2rem;
+            box-shadow: -20px 20px 100px white;
+            transform: skewY(0.5deg);
+
+            transition-property: all;
+            transition-duration: 1s;
+            transition-delay: 0s;
+            transition-timing-function: ease-in;
+        }
+
+        .header img:hover {
+            transform: scale(1.15, 1.15);
+        }
+        /********** HEADING **********/
+
+
+        /********** LOG IN BUTTON **********/
+        .login-btn button {
+            display: none;
+            width: 50px;
+            height: 30px;
+            background-color: #231651;
+            color: white;
+            border: none;
+        }
+        .login-btn button:hover {
+            border: 2px solid white;
+            border-radius: 4px;
+        }
+        /********** LOG IN BUTTON **********/
+
+
+        /********** MAIN CONTENT **********/
+        .main {
+            width: 100%;
+            height: 200vh;
+            padding: 5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-gap: 0.5rem;
+        }
+        .main:hover {
+            border: 2px solid darkviolet;
+        }
+        .main .item {
+            box-shadow: -1px -1px 10px black;
+        }
+        .main .item:hover {
+            box-shadow: -8px -8px 10px black;
+        }
+        /********** MAIN CONTENT **********/
+
+
+        /********** FOOTER **********/
+        .footer {
+            width: 100%;
+            min-height: 15rem;
+            background-color: #231651;
+        }
+        /********** FOOTER **********/
+
+
+        /********** NAVIGATION BAR**********/
+        .navbar {
+            background-color: #231651;
+            display: flex;
+        }
+        .link-blocks {
+            width: 7rem;
+            height: 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .link-blocks a {
+            text-decoration: none;
+            color: white;
+            font-family: Helvetica;
+            font-size: medium;
+        }
+        .navitem1 {
+            background-color: lightseagreen;
+        }
+        .link-blocks:hover {
+            background-color: lightseagreen;
+            opacity: 0.5;
+        }
+        /********** NAVIGATION BAR**********/
+
+
+        /********** RESPONSIVE LAYOUT **********/
+        @media screen and (max-width: 550px) {
+            .navbar {
+                display: none;
+            }
+            .responsive-bar {
+                width: 100%;
+                height: 60vh;
+                display: flex;
+                flex-direction: column;   
+            }
+            .link-blocks {
+                width: 100%;
+                height: 4rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .responsive-blur {
+                filter: blur(4px);
+            }
+            .menu-icon {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+            .header {
+                display: flex;
+                justify-content: space-between;
+            }
+            .heading {
+                padding-top: 3rem;
+            }
+            .login-btn button {
+                display: inline;
+            }
+            .header img {
+                display: none;
+            }
+            .main {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(4, 1fr);
+            }
+        }
+        /********** RESPONSIVE LAYOUT **********/
+    
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="link-blocks navitem1"><a href="#">Home</a></div>
+        <div class="link-blocks navitem2"><a href="#">Animations</a></div>
+        <div class="link-blocks navitem3"><a href="#">Courses</a></div>
+        <div class="link-blocks navitem4"><a href="#">About</a></div>
+        <div class="link-blocks navitem5"><a href="#">Log In</a></div>
+    </div>
+
+    <div class="header">
+        <div class="menu-icon">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <div class="heading">
+            <h1>AnimatedWorld</h1>
+            <!-- <h5>Understanding the world with coding</h5> -->
+            <img src="animated-world.gif" alt="Image not available">
+        </div>
+        <div class="login-btn">
+            <button>Log In</button>
+        </div>
+    </div>
+    
+    <div class="main">
+        <div class="item item1"></div>
+        <div class="item item2"></div>
+        <div class="item item3"></div>
+        <div class="item item4"></div>
+    </div>
+
+    <div class="footer"></div>
+
+    <script src="action.js"></script>
+</body>
+</html>
